@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TextApp/TextApp.csproj" />
+  <Project Path="TextModelLib/TextModelLib.csproj" />
+</Solution>
